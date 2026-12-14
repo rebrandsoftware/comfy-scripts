@@ -47,7 +47,11 @@ declare -A DEST_MAP=(
   [style_models]="$COMFY_DIR/models/style_models"
   [image_projects]="$COMFY_DIR/models/image_projects"
 
-  [csv]="$COMFY_DIR/custom_nodes/csv"
+  [csv]="$COMFY_DIR/custom_nodes/comfyui-ez-af-nodes/data/CSV"
+
+  [refmod_people]="$COMFY_DIR/models/refmods/people"
+  [refmod_voice]="$COMFY_DIR/models/refmods/audio"
+  [refmod_complete]="$COMFY_DIR/models/refmods/combined"
 
   # New: diffusion_models bucket
   [diffusion_models]="$COMFY_DIR/models/diffusion_models"
