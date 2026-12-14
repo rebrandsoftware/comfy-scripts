@@ -47,7 +47,7 @@ declare -A DEST_MAP=(
   [style_models]="$COMFY_DIR/models/style_models"
   [image_projects]="$COMFY_DIR/models/image_projects"
 
-  [csv]="$COMFY_DIR/custom_nodes/comfyui-ez-af-nodes/data/CSV"
+  [csv]="$COMFY_DIR/custom_nodes/csv"
 
   [refmod_people]="$COMFY_DIR/models/refmods/people"
   [refmod_voice]="$COMFY_DIR/models/refmods/audio"
