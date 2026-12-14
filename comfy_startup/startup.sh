@@ -49,9 +49,9 @@ declare -A DEST_MAP=(
 
   [csv]="$COMFY_DIR/custom_nodes/csv"
 
-  [refmod_people]="$COMFY_DIR/models/refmods/people"
-  [refmod_voice]="$COMFY_DIR/models/refmods/audio"
-  [refmod_complete]="$COMFY_DIR/models/refmods/combined"
+  [refmod_people]="$COMFY_DIR/models/refmods"
+  [refmod_voice]="$COMFY_DIR/models/refmods"
+  [refmod_complete]="$COMFY_DIR/models/refmods"
 
   # New: diffusion_models bucket
   [diffusion_models]="$COMFY_DIR/models/diffusion_models"
